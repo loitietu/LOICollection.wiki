@@ -7,4 +7,4 @@
    - Don't make wheels repeatedly.
    - Don't read the code too badly, and use nested functions less.
  - See you at the next wiki.
-### LOICollection
+# LOICollection
