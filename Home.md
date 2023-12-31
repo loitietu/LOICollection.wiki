@@ -2,6 +2,7 @@
 ## In this article, I will teach you how to create your own plug-in and call `LOICollectionAPI`.
  - You can try to develop independently.
 ### Let's get started:
+### references
  - Reference warehouse:
    - [LLEssentials](https://github.com/LiteLDev/LLEssentials)
    - [BEPlaceholderAPI](https://github.com/LiteLDev/BEPlaceholderAPI)
